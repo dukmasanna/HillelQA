@@ -1,0 +1,100 @@
+* {
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: lightyellow;
+    background-image: linear-gradient(to right, #fff9c4, #bbf7d0);
+    min-height: 100vh;
+    color: #333333;
+    font-size: 16px;
+    margin: 20px;
+}
+
+h1 {
+    color: #1f3a60;
+    font-size: 2em;
+    font-weight: bold;
+    text-align: center;
+    background-color: #cfe1b9;
+    border: 2px solid #7f9172;
+    padding: 12px;
+}
+
+h2 {
+    color: #1e3a8a;
+    font-size: 1.4em;
+    font-weight: 600;
+    background-color: #cfe1b9;
+    border: 2px solid #7f9172;
+    padding: 8px 12px;
+}
+
+h3 {
+    color: #475569;
+    font-size: 1.15em;
+}
+
+h2:last-of-type ~ h3 {
+    text-decoration: underline;
+}
+
+p {
+    font-size: 16px;
+    text-align: left;
+}
+
+em {
+    font-style: italic;
+    color: #6d28d9;
+}
+
+a {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+table {
+    background-color: #f6faf2;
+    border: 2px solid #7f9172;
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 650px;
+}
+
+th, td {
+    border: 1px solid #a3b18a;
+    padding: 10px 14px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background-color: #cfe1b9;
+    color: #1e40af;
+    font-weight: bold;
+}
+
+td:first-child {
+    color: #15803d;
+}
+
+td ol, td ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+img {
+    height: 250px;
+    width: auto;
+    border: 2px solid #cbd5e1;
+    margin: 5px;
+}
+
+img[alt="Photo of Anna"] {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+}
